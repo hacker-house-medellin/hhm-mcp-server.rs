@@ -1,7 +1,0 @@
-/target/
-/.env
-/.env.*
-/env/dec/
-/.sops.yaml
-*.agekey
-*.age-key
